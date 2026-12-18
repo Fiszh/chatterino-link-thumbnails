@@ -7,7 +7,6 @@ local RETRIES = 3
 local MAX_PER_MESSAGE = 3 -- distinct links; the rest stay as plain links
 
 local HOSTS = {
-    "kappa.lol",
     "i.nuuls.com",
     "imgur.com",
     "gyazo.com",
@@ -23,9 +22,19 @@ local HOSTS = {
     "tenor.com",
     "media.mrdoebs.lol",
     "femboy.beauty",
-    "segs.lol",
     "olrite.lol",
     "p.ftk.li",
+    "kappalol.com",
+    "kappa.gay",
+    "kappa.soy",
+    "potat.gay",
+    "potat.irish",
+    "failed.gay",
+    "agraelus.gay",
+    "i.spanix.team",
+    "imgur.gay",
+    "puppy.wf",
+    "i.xslash.ovh"
 }
 
 local EXTENSIONS = { png = true, jpg = true, jpeg = true, gif = true, webp = true, avif = true }
